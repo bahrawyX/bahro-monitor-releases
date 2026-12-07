@@ -9,7 +9,22 @@
 
 <p align="center"><a href="https://github.com/bahrawyX/bahro-monitor-releases/releases/latest"><b>⬇ Download the latest version</b></a></p>
 
+![Bahro Monitor widgets: CPU, GPU, memory, fans, network with Test speed, storage and processes](screenshot.png)
+
 This repository only hosts the installers and the update feed. Installed copies update themselves from here.
+
+## What you get
+
+- **Widgets on your desktop** for CPU, GPU, memory, fans, storage, network and the busiest programs, in three sizes.
+  Drag them anywhere; they snap to each other and to the screen edges.
+- **Network** speed with the peak of the last 5 minutes, and a **Test speed** button that measures your connection
+  like fast.com.
+- **Memory cleaner**: one click (or Ctrl+Alt+M) frees RAM held by programs and the Windows cache.
+- **Top bar** with your key readings, network speed, date and time. It slides away for full-screen apps.
+- **Alerts** for hot parts, full memory or a stopped fan, with quiet hours and a quiet mode while you game.
+- **24 h history** of temperatures, loads and network, with an optional CSV log.
+- **FPS counter** for games: frames per second, 1% low and frame time.
+- **Light**: the app is native Rust (Win32 + Direct2D) and uses about 20 MB of memory and 0.1 % CPU.
 
 ## Install
 
@@ -35,4 +50,5 @@ Found a bug or something odd? [Open an issue](https://github.com/bahrawyX/bahro-
 ## Privacy
 
 Everything stays on your PC. The sensor service only listens on this computer (`127.0.0.1`), and the only network
-request Bahro makes is the update check to this page, which you can turn off.
+requests Bahro makes are the update check to this page, which you can turn off, and the speed test when you click
+**Test speed** (it downloads and uploads test data to Cloudflare's speed test, speed.cloudflare.com).
